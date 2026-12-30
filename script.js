@@ -62,8 +62,8 @@ document.querySelectorAll('.project[data-number="005."] .artwork').forEach(cover
 });
 document.querySelectorAll('.project[data-number="012."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/012/GALLERY/cover.png';
-  cover.style.backgroundImage="url('images/012/GALLERY/cover.png')";
+  cover.dataset.previewSrc='images/012/GALLERY/cover.jpg';
+  cover.style.backgroundImage="url('images/012/GALLERY/cover.jpg')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
