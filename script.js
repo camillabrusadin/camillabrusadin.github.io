@@ -1,255 +1,231 @@
-const sourceMetadata={
-  '001.':{title:'Palomar guarda il mondo — Un atlante fotografico dello sguardo di Italo Calvino',type:'Editorial Design',client:'Personal project',year:'2022'},
-  '002.':{title:'Arte Rupestre Valcamonica — Identità visiva per il patrimonio rupestre della Valle Camonica',type:'Branding',client:'Personal project',year:'2022'},
-  '003.':{title:'Illumia — Un progetto speculativo sul cambiamento climatico e lo sguardo del Sole',type:'Speculative Design',client:'BA Thesis',year:'2023'},
-  '004.':{title:'Anthropogenic Narratives — Una mostra sulle prospettive non umane e il cambiamento climatico',type:'Exhibition Branding',client:'Triennale Milano',year:'2023'},
-  '005.':{title:'Internet Art Archive — Un archivio digitale per documentare e preservare la net art',type:'Web Design',client:'Personal project',year:'2023'},
-  '006.':{title:'Questo è ciò che chiamo amicizia — Racconti e immagini per esplorare i legami di amicizia',type:'Editorial Design',client:'Personal project',year:'2024'},
-  '007.':{title:'Capsula — Un’app per raccogliere e riscoprire i propri ricordi',type:'Interaction Design',client:'Personal project',year:'2024'},
-  '008.':{type:'Editorial Design',client:'Personal project',year:'2024'},
-  '009.':{title:'No! The sound of dissens — Una pubblicazione sul suono come forma di dissenso',type:'Publication',client:'Personal project',year:'2025'},
-  '010.':{type:'Design for the Territory',client:'Personal project',year:'2024'},
-  '011.':{title:"L'altra — Un cortometraggio sulla convivenza e la distanza tra due sconosciute",type:'Video Making',client:'Personal project',year:'2025'},
-  '012.':{type:'Research',client:'MA Thesis',year:'2026'}
-};
-document.querySelectorAll('.project').forEach(project=>{
-  Object.assign(project.dataset,sourceMetadata[project.dataset.number]||{});
-  if(['001.','002.','003.','004.','005.','006.','007.','009.','011.'].includes(project.dataset.number)) project.dataset.title=project.dataset.title.split(' — ')[0];
-});
-const projects=[...document.querySelectorAll('.project')].reverse();
-const track=document.querySelector('.track');
-projects.forEach(project=>track.append(project));
-document.querySelectorAll('.project[data-number="001."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/001/cover/timbro.png';
-  cover.style.backgroundImage="url('images/001/cover/timbro.png')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-document.querySelectorAll('.project[data-number="002."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/002/cover/cover.gif';
-  cover.style.backgroundImage="url('images/002/cover/cover.gif')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-document.querySelectorAll('.project[data-number="003."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/003/cover/cover.png';
-  cover.style.backgroundImage="url('images/003/cover/cover.png')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-document.querySelectorAll('.project[data-number="004."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/004/cover/cover.png';
-  cover.style.backgroundImage="url('images/004/cover/cover.png')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-document.querySelectorAll('.project[data-number="005."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover','project-cover-005');
-  cover.dataset.previewSrc='images/005/cover.gif';
-  cover.dataset.previewAspect='1.5';
-  cover.style.backgroundImage="url('images/005/cover.gif')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-document.querySelectorAll('.project[data-number="012."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/012/GALLERY/cover.jpg';
-  cover.style.backgroundImage="url('images/012/GALLERY/cover.jpg')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-document.querySelectorAll('.project[data-number="008."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/008/cover/Impaginato_Alteri 43.png';
-  cover.style.backgroundImage="url('images/008/cover/Impaginato_Alteri 43.png')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-document.querySelectorAll('.project[data-number="009."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/009/cover/Slide 16_9 - 9.png';
-  cover.style.backgroundImage="url('images/009/cover/Slide 16_9 - 9.png')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-document.querySelectorAll('.project[data-number="010."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/010/cover/Frame 23.png';
-  cover.style.backgroundImage="url('images/010/cover/Frame 23.png')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-document.querySelectorAll('.project[data-number="007."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/007/COVER/cover-3.png';
-  cover.style.backgroundImage="url('images/007/COVER/cover-3.png')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-document.querySelectorAll('.project[data-number="006."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/006/cover/cover.png';
-  cover.style.backgroundImage="url('images/006/cover/cover.png')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-document.querySelectorAll('.project[data-number="011."] .artwork').forEach(cover=>{
-  cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/011/COVER/cover.png';
-  cover.style.backgroundImage="url('images/011/COVER/cover.png')";
-  cover.style.backgroundSize='auto 100svh';
-  cover.style.backgroundRepeat='no-repeat';
-  cover.style.backgroundPosition='center';
-});
-const counter=document.querySelector('.project-count');
-const cue=document.querySelector('.cursor-cue');
-const progress=document.querySelector('.progress span');
-const gallery=document.querySelector('.gallery');
-const gridList=document.querySelector('.grid-list');
-const gridPreview=document.querySelector('.grid-preview');
-const isMobileViewport=window.matchMedia('(max-width: 640px)').matches;
-let current=0;
-const requestedView=isMobileViewport?'full':new URLSearchParams(location.search).get('view');
-const cloneSlide=source=>{
-  const clone=source.cloneNode(true);
-  clone.classList.add('project-clone');
-  clone.setAttribute('aria-hidden','true');
-  clone.inert=true;
-  return clone;
-};
-const duplicateSlides=()=>projects.map(cloneSlide);
-track.prepend(...duplicateSlides());
-track.append(...duplicateSlides());
-let snapAfterTransition=null;
-const centeredOffset=slide=>slide.offsetLeft-(gallery.clientWidth-slide.offsetWidth)/2;
-track.addEventListener('transitionend',event=>{
-  if(event.target!==track||event.propertyName!=='transform'||snapAfterTransition===null)return;
-  const slide=track.children[snapAfterTransition];
-  track.style.transition='none';
-  track.style.transform=`translate3d(${-centeredOffset(slide)}px,0,0)`;
-  track.offsetHeight;
-  track.style.transition='';
-  snapAfterTransition=null;
+const track = document.querySelector('.track');
+const gallery = document.querySelector('.gallery');
+const counter = document.querySelector('.project-count');
+const progress = document.querySelector('.progress span');
+const cue = document.querySelector('.cursor-cue');
+const gridList = document.querySelector('.grid-list');
+const gridPreview = document.querySelector('.grid-preview');
+const projects = portfolioProjects;
+let current = 0;
+let snapAfterTransition = null;
+let suppressClickUntil = 0;
+
+function coverUrl(project, preview = false) {
+  const variants = portfolioMedia[project.cover];
+  if (!variants) return project.cover;
+  const target = preview ? 600 : Math.min(1920, window.innerWidth * (window.devicePixelRatio || 1));
+  return (variants.find(variant => variant.width >= target) || variants.at(-1)).src;
+}
+
+function makeSlide(project, index, clone = false) {
+  const slide = document.createElement('article');
+  slide.className = 'project';
+  Object.assign(slide.dataset, {
+    number: project.number, title: project.title, type: project.type,
+    client: project.client, year: project.year, index: String(index)
+  });
+  if (clone) {
+    slide.classList.add('project-clone');
+    slide.setAttribute('aria-hidden', 'true');
+    slide.inert = true;
+  } else {
+    slide.tabIndex = 0;
+    slide.setAttribute('role', 'link');
+    slide.setAttribute('aria-label', `Apri progetto ${project.title}`);
+    const open = () => {
+      if (Date.now() >= suppressClickUntil) location.href = `project.html?item=${index}&from=full`;
+    };
+    slide.addEventListener('click', open);
+    slide.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        open();
+      }
+    });
+  }
+  const artwork = document.createElement('div');
+  artwork.className = `artwork project-cover ${project.artwork || ''}`;
+  if (project.number === '005.') artwork.classList.add('project-cover-005');
+  artwork.setAttribute('role', 'img');
+  artwork.setAttribute('aria-label', project.title);
+  slide.append(artwork);
+  return slide;
+}
+
+// Three sets allow the gallery to wrap smoothly without loading every cover.
+for (let set = 0; set < 3; set++) {
+  projects.forEach((project, index) => track.append(makeSlide(project, index, set !== 1)));
+}
+
+function loadNearby(physicalIndex) {
+  [...track.children].forEach((slide, index) => {
+    const artwork = slide.querySelector('.artwork');
+    if (Math.abs(index - physicalIndex) <= 1) {
+      artwork.style.backgroundImage = `url(${JSON.stringify(coverUrl(projects[Number(slide.dataset.index)]))})`;
+    } else {
+      artwork.style.removeProperty('background-image');
+    }
+  });
+}
+
+function centeredOffset(slide) {
+  return slide.offsetLeft - (gallery.clientWidth - slide.offsetWidth) / 2;
+}
+
+function snapTo(index) {
+  const slide = track.children[index];
+  track.style.transition = 'none';
+  track.style.transform = `translate3d(${-centeredOffset(slide)}px,0,0)`;
+  void track.offsetHeight;
+  track.style.transition = '';
+  loadNearby(index);
+}
+
+track.addEventListener('transitionend', event => {
+  if (event.target !== track || event.propertyName !== 'transform' || snapAfterTransition === null) return;
+  snapTo(snapAfterTransition);
+  snapAfterTransition = null;
 });
 
-function showProject(index,direction=0){
-  const previous=current;
-  current=(index+projects.length)%projects.length;
-  const project=projects[current];
-  let physicalIndex=projects.length+current;
-  if(direction>0&&previous===projects.length-1&&current===0){physicalIndex=projects.length*2;snapAfterTransition=projects.length}
-  else if(direction<0&&previous===0&&current===projects.length-1){physicalIndex=projects.length-1;snapAfterTransition=projects.length*2-1}
-  else snapAfterTransition=null;
-  const translate=centeredOffset(track.children[physicalIndex]);
-  track.style.transform=`translate3d(${-translate}px,0,0)`;
-  const counterNumber=document.createElement('span');
-  const counterTitle=document.createElement('span');
-  counterNumber.textContent=project.dataset.number;
-  counterTitle.textContent=project.dataset.title;
-  counter.replaceChildren(counterNumber,counterTitle);
-  counter.href=`project.html?item=${current}&from=full`;
-  progress.style.width=`${100/projects.length}%`;
-  progress.style.transform=`translateX(${current*100}%)`;
+function showProject(index, direction = 0) {
+  if (snapAfterTransition !== null) {
+    snapTo(snapAfterTransition);
+    snapAfterTransition = null;
+  }
+  const previous = current;
+  current = (index + projects.length) % projects.length;
+  let physicalIndex = projects.length + current;
+  snapAfterTransition = null;
+  if (direction > 0 && previous === projects.length - 1 && current === 0) {
+    physicalIndex = projects.length * 2;
+    snapAfterTransition = projects.length;
+  } else if (direction < 0 && previous === 0 && current === projects.length - 1) {
+    physicalIndex = projects.length - 1;
+    snapAfterTransition = projects.length * 2 - 1;
+  }
+  loadNearby(physicalIndex);
+  track.style.transform = `translate3d(${-centeredOffset(track.children[physicalIndex])}px,0,0)`;
+  [...track.children].forEach(slide => {
+    if (slide.classList.contains('project-clone')) return;
+    const active = Number(slide.dataset.index) === current;
+    slide.tabIndex = active ? 0 : -1;
+    slide.setAttribute('aria-hidden', String(!active));
+  });
+  const project = projects[current];
+  const number = document.createElement('span');
+  const title = document.createElement('span');
+  number.textContent = project.number;
+  title.textContent = project.title;
+  counter.replaceChildren(number, title);
+  counter.href = `project.html?item=${current}&from=full`;
+  progress.style.width = `${100 / projects.length}%`;
+  progress.style.transform = `translateX(${current * 100}%)`;
+  if (snapAfterTransition !== null && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    snapTo(snapAfterTransition);
+    snapAfterTransition = null;
+  }
 }
-function setView(view){
-  document.body.dataset.view=view;
-  document.querySelectorAll('.section-link[data-view-link]').forEach(link=>{
-    const active=link.dataset.viewLink===view;
-    link.classList.toggle('is-active',active);
-    if(active)link.setAttribute('aria-current','page');
+
+function setView(view) {
+  document.body.dataset.view = view;
+  document.querySelectorAll('[data-view-link]').forEach(link => {
+    const active = link.dataset.viewLink === view;
+    link.classList.toggle('is-active', active);
+    if (active) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
-  document.querySelectorAll('.view-button').forEach(button=>{
-    const active=button.dataset.viewTarget===view;
-    button.classList.toggle('is-active',active);
-    button.setAttribute('aria-pressed',String(active));
-  });
 }
-document.querySelectorAll('.view-button').forEach(button=>button.addEventListener('click',()=>setView(button.dataset.viewTarget)));
-if(requestedView==='grid'||requestedView==='full')setView(requestedView);
-let suppressGalleryClickUntil=0;
-document.querySelector('.hit-left').addEventListener('click',event=>{
-  if(Date.now()<suppressGalleryClickUntil){event.preventDefault();return}
-  showProject(current-1,-1);
-});
-document.querySelector('.hit-right').addEventListener('click',event=>{
-  if(Date.now()<suppressGalleryClickUntil){event.preventDefault();return}
-  showProject(current+1,1);
-});
-gallery.addEventListener('mousemove',event=>{
-  cue.style.left=`${event.clientX}px`;cue.style.top=`${event.clientY}px`;
-  cue.textContent=event.clientX<window.innerWidth/2?'PREVIOUS':'NEXT';
-});
-gallery.addEventListener('mouseleave',()=>cue.style.opacity='0');
-gallery.addEventListener('mouseenter',()=>cue.style.opacity='1');
-document.addEventListener('keydown',event=>{
-  if(event.key==='ArrowRight')showProject(current+1,1);
-  if(event.key==='ArrowLeft')showProject(current-1,-1);
-});
-let touchStart=0;
-gallery.addEventListener('touchstart',event=>touchStart=event.changedTouches[0].clientX,{passive:true});
-gallery.addEventListener('touchend',event=>{
-  const distance=event.changedTouches[0].clientX-touchStart;
-  if(Math.abs(distance)>40){
-    showProject(current+(distance<0?1:-1),distance<0?1:-1);
-    suppressGalleryClickUntil=Date.now()+700;
-  }
-},{passive:true});
 
-projects.forEach((project,index)=>{
-  const openProject=()=>{
-    if(window.matchMedia('(max-width: 640px)').matches)return;
-    location.href=`project.html?item=${index}&from=${document.body.dataset.view||'full'}`;
+function hidePreview() {
+  gridList.classList.remove('has-hover');
+  gridList.querySelectorAll('.is-hovered').forEach(row => row.classList.remove('is-hovered'));
+  gridPreview.replaceChildren();
+  gridPreview.setAttribute('aria-hidden', 'true');
+}
+
+projects.forEach((project, index) => {
+  const row = document.createElement('a');
+  row.className = 'project-row';
+  row.href = `project.html?item=${index}&from=grid`;
+  const identity = document.createElement('span');
+  identity.className = 'row-identity';
+  for (const [className, value] of [['row-number', project.number], ['row-title', project.title]]) {
+    const span = document.createElement('span');
+    span.className = className;
+    span.textContent = value;
+    identity.append(span);
+  }
+  row.append(identity);
+  for (const [className, value] of [['row-type', project.type], ['row-client', project.client], ['row-year', project.year]]) {
+    const span = document.createElement('span');
+    span.className = className;
+    span.textContent = value;
+    row.append(span);
+  }
+  const showPreview = () => {
+    hidePreview();
+    gridList.classList.add('has-hover');
+    row.classList.add('is-hovered');
+    const visual = document.createElement('div');
+    visual.className = 'preview-visual';
+    const number = document.createElement('span');
+    number.className = 'preview-number';
+    number.textContent = project.number;
+    const artwork = document.createElement('div');
+    artwork.className = 'artwork project-cover';
+    if (project.number === '005.') artwork.classList.add('project-cover-005');
+    artwork.style.backgroundImage = `url(${JSON.stringify(coverUrl(project, true))})`;
+    const variants = portfolioMedia[project.cover];
+    if (variants) artwork.style.aspectRatio = `${variants[0].width} / ${variants[0].height}`;
+    visual.append(number, artwork);
+    const data = document.createElement('div');
+    data.className = 'preview-data';
+    data.textContent = [project.title, project.type, project.client, project.year].filter(Boolean).join(', ');
+    gridPreview.append(visual, data);
+    gridPreview.setAttribute('aria-hidden', 'false');
   };
-  project.addEventListener('click',openProject);
-  project.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openProject()}});
-  const row=document.createElement('a');
-  row.className='project-row';row.href=`project.html?item=${index}&from=grid`;row.setAttribute('role','listitem');
-  row.innerHTML=`<span class="row-identity"><span class="row-number">${project.dataset.number}</span><span class="row-title">${project.dataset.title}</span></span><span class="row-type">${project.dataset.type}</span><span class="row-client">${project.dataset.client}</span><span class="row-year">${project.dataset.year}</span>`;
-  const showPreview=()=>{
-    gridList.classList.add('has-hover');row.classList.add('is-hovered');
-    const previewVisual=document.createElement("div");
-    previewVisual.className="preview-visual";
-    const previewNumber=document.createElement("span");
-    previewNumber.className="preview-number";
-    previewNumber.textContent=project.dataset.number;
-    const previewArtwork=project.querySelector(".artwork").cloneNode(true);
-    if(previewArtwork.dataset.previewSrc){
-      const image=new Image();
-      image.onload=()=>previewArtwork.style.aspectRatio=previewArtwork.dataset.previewAspect||`${image.naturalWidth} / ${image.naturalHeight}`;
-      image.src=previewArtwork.dataset.previewSrc;
-    }
-    previewVisual.append(previewNumber,previewArtwork);
-    const previewData=document.createElement("div");
-    previewData.className="preview-data";
-    previewData.textContent=[project.dataset.title,project.dataset.type,project.dataset.client,project.dataset.year].filter(Boolean).join(", ");
-    gridPreview.replaceChildren(previewVisual,previewData);
-    gridPreview.setAttribute('aria-hidden','false');
-  };
-  const hidePreview=()=>{
-    gridList.classList.remove('has-hover');row.classList.remove('is-hovered');
-    gridPreview.replaceChildren();gridPreview.setAttribute('aria-hidden','true');
-  };
-  row.addEventListener('mouseenter',showPreview);
-  row.addEventListener('mouseleave',hidePreview);
-  row.addEventListener('focus',showPreview);
-  row.addEventListener('blur',hidePreview);
+  row.addEventListener('mouseenter', showPreview);
+  row.addEventListener('focus', showPreview);
+  row.addEventListener('mouseleave', hidePreview);
+  row.addEventListener('blur', hidePreview);
   gridList.append(row);
 });
+
+const requestedView = new URLSearchParams(location.search).get('view');
+setView(requestedView === 'grid' ? 'grid' : 'full');
+document.querySelector('.hit-left').addEventListener('click', () => {
+  if (Date.now() >= suppressClickUntil) showProject(current - 1, -1);
+});
+document.querySelector('.hit-right').addEventListener('click', () => {
+  if (Date.now() >= suppressClickUntil) showProject(current + 1, 1);
+});
+gallery.addEventListener('mousemove', event => {
+  cue.style.left = `${event.clientX}px`;
+  cue.style.top = `${event.clientY}px`;
+  cue.textContent = event.clientX < window.innerWidth / 2 ? 'PREVIOUS' : 'NEXT';
+});
+gallery.addEventListener('mouseleave', () => cue.style.opacity = '0');
+gallery.addEventListener('mouseenter', () => cue.style.opacity = '1');
+document.addEventListener('keydown', event => {
+  if (document.body.dataset.view !== 'full') return;
+  if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+    event.preventDefault();
+    const direction = event.key === 'ArrowRight' ? 1 : -1;
+    showProject(current + direction, direction);
+  }
+});
+let touchStart = 0;
+gallery.addEventListener('touchstart', event => touchStart = event.changedTouches[0].clientX, {passive: true});
+gallery.addEventListener('touchend', event => {
+  const distance = event.changedTouches[0].clientX - touchStart;
+  if (Math.abs(distance) > 40) {
+    const direction = distance < 0 ? 1 : -1;
+    showProject(current + direction, direction);
+    suppressClickUntil = Date.now() + 700;
+  }
+}, {passive: true});
+window.addEventListener('resize', () => {
+  snapAfterTransition = null;
+  if (document.body.dataset.view === 'full') snapTo(projects.length + current);
+});
 showProject(0);
-window.addEventListener('resize',()=>showProject(current));

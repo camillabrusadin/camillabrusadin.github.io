@@ -1,0 +1,6 @@
+# Gli originali restano nel repository e non vengono pubblicati da Jekyll.
+exclude:
+  - images
+  - tools
+  - README.md
+  - .DS_Store
