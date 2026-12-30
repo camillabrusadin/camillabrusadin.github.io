@@ -65,8 +65,8 @@ if(project.number==='012.'){
   const renderMedia=([file,kind,aspect],index)=>{
     const src=`images/012/GALLERY/${encodeURIComponent(file)}`;
     return kind==='video'
-      ? `<video class="detail-image project-photo" src="${src}" aria-label="Border Memory, video ${index+1}" data-gallery-index="${index+1}" data-aspect="${aspect}" data-reveal autoplay muted loop playsinline preload="metadata"></video>`
-      : `<img class="detail-image project-photo" src="${src}" alt="Border Memory, image ${index+1}" data-gallery-index="${index+1}" data-aspect="${aspect}" data-reveal loading="lazy">`;
+      ? `<video class="detail-image project-photo" src="${src}" aria-label="Border Memory, video ${index+1}" data-gallery-index="${index+1}" data-aspect="${aspect}" autoplay muted loop playsinline preload="metadata"></video>`
+      : `<img class="detail-image project-photo" src="${src}" alt="Border Memory, image ${index+1}" data-gallery-index="${index+1}" data-aspect="${aspect}" loading="lazy">`;
   };
   gallery.innerHTML=`<div class="detail-image-row detail-image-row--triple">${media.slice(0,4).map((item,index)=>renderMedia(item,index===0?0:index+1)).join('')}</div>`
     + media.slice(4).map((item,index)=>`<div class="detail-image-row detail-image-row--single">${renderMedia(item,index+5)}</div>`).join('');
@@ -102,7 +102,7 @@ if(project.number==='011.'){
     'Sequenza 01.00_09_39_22.Immagine014 copia.jpg',
     'Sequenza 01.00_10_53_09.Immagine015 copia.jpg',
     'Sequenza 01.00_25_02_19.Immagine002 copia.jpg'
-  ].map((file,index)=>`<img class="detail-image project-photo" src="images/011/Gallery/${encodeURIComponent(file).replaceAll('%2F','/')}" alt="L'altra, fotogramma ${index+1}" data-reveal loading="lazy">`).join('');
+  ].map((file,index)=>`<img class="detail-image project-photo" src="images/011/Gallery/${encodeURIComponent(file).replaceAll('%2F','/')}" alt="L'altra, fotogramma ${index+1}" loading="lazy">`).join('');
 }
 if(project.number==='010.'){
   document.querySelector('.detail-gallery').innerHTML=[
@@ -113,8 +113,8 @@ if(project.number==='010.'){
     ['images/010/gallery/6.mp4','video'],
     ['images/010/gallery/6_Sentiero.mov','video']
   ].map(([src,kind],index)=>kind==='video'
-    ? `<video class="detail-image project-photo" src="${src}" aria-label="Impasse, video ${index+1}" data-reveal autoplay muted loop playsinline preload="metadata"></video>`
-    : `<img class="detail-image project-photo" src="${src}" alt="Impasse, immagine ${index+1}" data-reveal loading="lazy">`
+    ? `<video class="detail-image project-photo" src="${src}" aria-label="Impasse, video ${index+1}" autoplay muted loop playsinline preload="metadata"></video>`
+    : `<img class="detail-image project-photo" src="${src}" alt="Impasse, immagine ${index+1}" loading="lazy">`
   ).join('');
 }
 if(project.number==='006.'){
@@ -125,12 +125,12 @@ if(project.number==='006.'){
     'images/006/gallery/4.jpg',
     'images/006/gallery/5.jpg',
     'images/006/gallery/6.JPG'
-  ].map((src,index)=>`<img class="detail-image project-photo" src="${src}" alt="Questo è ciò che chiamo amicizia, immagine ${index+1}" data-reveal loading="lazy">`).join('');
+  ].map((src,index)=>`<img class="detail-image project-photo" src="${src}" alt="Questo è ciò che chiamo amicizia, immagine ${index+1}" loading="lazy">`).join('');
 }
 if(project.number==='007.'){
   const gallery=document.querySelector('.detail-gallery');
   const images=Array.from({length:12},(_,index)=>`images/007/gallery/${String(index+1).padStart(2,'0')}.png`);
-  const renderImage=(src,index)=>`<img class="detail-image project-photo" src="${src}" alt="Capsula, immagine ${index+1}" data-reveal loading="lazy">`;
+  const renderImage=(src,index)=>`<img class="detail-image project-photo" src="${src}" alt="Capsula, immagine ${index+1}" loading="lazy">`;
   gallery.innerHTML=renderImage(images[0],0)
     + renderImage(images[11],11)
     + `<div class="detail-image-row detail-image-row--triple">${images.slice(1,4).map((src,index)=>renderImage(src,index+1)).join('')}</div>`
@@ -153,8 +153,8 @@ if(project.number==='008.'){
     ['images/008/gallery/11.jpg','image'],
     ['images/008/gallery/12.jpg','image']
   ].map(([src,kind],index)=>kind==='video'
-    ? `<video class="detail-image project-photo" src="${src}" aria-label="Alteri, video ${index+1}" data-reveal autoplay muted loop playsinline preload="metadata"></video>`
-    : `<img class="detail-image project-photo" src="${src}" alt="Alteri, immagine ${index+1}" data-reveal loading="lazy">`
+    ? `<video class="detail-image project-photo" src="${src}" aria-label="Alteri, video ${index+1}" autoplay muted loop playsinline preload="metadata"></video>`
+    : `<img class="detail-image project-photo" src="${src}" alt="Alteri, immagine ${index+1}" loading="lazy">`
   ).join('');
 }
 if(project.number==='009.'){
@@ -168,7 +168,7 @@ if(project.number==='009.'){
     'images/009/gallery/gallery02/06.png',
     'images/009/gallery/gallery02/07.gif'
   ];
-  const renderImage=(src,index)=>`<img class="detail-image project-photo" src="${src}" alt="No! The sound of dissens ${index+1}" data-gallery-index="${index}" data-reveal loading="lazy">`;
+  const renderImage=(src,index)=>`<img class="detail-image project-photo" src="${src}" alt="No! The sound of dissens ${index+1}" data-gallery-index="${index}" loading="lazy">`;
   gallery.innerHTML=`<div class="detail-image-row detail-image-row--first detail-image-row--same-height">${images.slice(0,2).map((src,index)=>renderImage(src,index+1)).join('')}</div>`
     + images.slice(2).map((src,index)=>renderImage(src,index+3)).join('');
   const referenceImage=gallery.querySelector('[data-gallery-index="4"]');
@@ -189,7 +189,7 @@ if(project.number==='001.'){
     'images/001/gallery/03.jpg',
     'images/001/gallery/04.jpg',
     'images/001/gallery/05.jpg',
-  ].map((src,index)=>`<img class="detail-image project-photo" src="${src}" alt="Palomar guarda il mondo ${index+1}" data-reveal loading="lazy">`).join('');
+  ].map((src,index)=>`<img class="detail-image project-photo" src="${src}" alt="Palomar guarda il mondo ${index+1}" loading="lazy">`).join('');
 }
 if(project.number==='002.'){
   document.querySelector('.detail-gallery').innerHTML=[
@@ -204,14 +204,14 @@ if(project.number==='002.'){
     'images/002/gallery/09.jpg',
     'images/002/gallery/10.jpg',
     'images/002/gallery/11.jpg',
-  ].map((src,index)=>`<img class="detail-image project-photo" src="${src}" alt="Arte Rupestre Valcamonica ${index+1}" data-reveal loading="lazy">`).join('');
+  ].map((src,index)=>`<img class="detail-image project-photo" src="${src}" alt="Arte Rupestre Valcamonica ${index+1}" loading="lazy">`).join('');
 }
 if(project.number==='003.'){
   document.querySelector('.detail-gallery').innerHTML=[
     ['images/003/gallery/01.jpg','image'],
     ['images/003/gallery/02.jpg','image'],
     ['images/003/gallery/03.mov','video'],
-    ['images/003/gallery/05.png','image'],
+    ['images/003/gallery/05.webp','image'],
     ['images/003/gallery/06.jpg','image'],
     ['images/003/gallery/08.jpeg',,'image'],
     ['images/003/gallery/09.mov','video'],
@@ -223,8 +223,8 @@ if(project.number==='003.'){
     ['images/003/gallery/181.jpg','image'],
     ['images/003/gallery/07.jpg','image'],
   ].map(([src,kind],index)=>kind==='video'
-    ? `<video class="detail-image project-photo" src="${src}" aria-label="Illumia, video ${index+1}" data-reveal autoplay muted loop playsinline preload="metadata"></video>`
-    : `<img class="detail-image project-photo" src="${src}" alt="Illumia, immagine ${index+1}" data-reveal loading="lazy">`
+    ? `<video class="detail-image project-photo" src="${src}" aria-label="Illumia, video ${index+1}" autoplay muted loop playsinline preload="metadata"></video>`
+    : `<img class="detail-image project-photo" src="${src}" alt="Illumia, immagine ${index+1}" loading="lazy">`
   ).join('');
 }
 if(project.number==='004.'){
@@ -239,8 +239,8 @@ if(project.number==='004.'){
     ['images/004/gallery/07.jpg','image'],
   ];
   const renderImage=([src,kind],index)=>kind==='video'
-    ? `<video class="detail-image project-photo" src="${src}" aria-label="Anthropogenic Narratives, video ${index+1}" data-reveal autoplay muted loop playsinline preload="metadata"></video>`
-    : `<img class="detail-image project-photo" src="${src}" alt="Anthropogenic Narratives, immagine ${index+1}" data-reveal loading="lazy">`;
+    ? `<video class="detail-image project-photo" src="${src}" aria-label="Anthropogenic Narratives, video ${index+1}" autoplay muted loop playsinline preload="metadata"></video>`
+    : `<img class="detail-image project-photo" src="${src}" alt="Anthropogenic Narratives, immagine ${index+1}" loading="lazy">`;
   gallery.innerHTML=images.slice(0,2).map(renderImage).join('')
     + `<div class="detail-image-row detail-image-row--anthropogenic">${images.slice(2,4).map((image,index)=>renderImage(image,index+2)).join('')}</div>`
     + images.slice(4).map((image,index)=>renderImage(image,index+4)).join('');
@@ -260,8 +260,8 @@ if(project.number==='005.'){
     ['images/005/gallery/09.mov','video'],
   ];
   const renderImage=([src,kind],index)=>kind==='video'
-    ? `<video class="detail-image project-photo" src="${src}" aria-label="Internet Art Archive, video ${index+1}" data-reveal autoplay muted loop playsinline preload="metadata"></video>`
-    : `<img class="detail-image project-photo" src="${src}" alt="Internet Art Archive, immagine ${index+1}" data-reveal loading="lazy">`;
+    ? `<video class="detail-image project-photo" src="${src}" aria-label="Internet Art Archive, video ${index+1}" autoplay muted loop playsinline preload="metadata"></video>`
+    : `<img class="detail-image project-photo" src="${src}" alt="Internet Art Archive, immagine ${index+1}" loading="lazy">`;
   gallery.innerHTML=images.slice(0,1).map(renderImage).join('')
     + `<div class="detail-image-row detail-image-row--pair">${images.slice(1,3).map((image,index)=>renderImage(image,index+1)).join('')}</div>`
     + `<div class="detail-image-row detail-image-row--pair">${images.slice(3,5).map((image,index)=>renderImage(image,index+3)).join('')}</div>`
@@ -358,54 +358,22 @@ projectCategories.className='detail-project-categories';
 });
 document.querySelector('.detail-description').append(projectCategories);
 
-let revealObserver;
-const revealGroups=new Map();
-const mediaIsReady=element=>element.dataset.revealFailed==="true"||(element instanceof HTMLImageElement
-  ? element.complete&&element.naturalWidth>0
-  : element instanceof HTMLVideoElement
-    ? element.readyState>=HTMLMediaElement.HAVE_CURRENT_DATA
-    : true);
-const revealWhenReady=target=>{
-  if(target.dataset.revealInView!=="true") return;
-  const group=revealGroups.get(target)||[target];
-  if(!group.every(mediaIsReady)) return;
-  group.forEach(element=>element.classList.add("is-visible"));
-  revealObserver.unobserve(target);
-};
-revealObserver=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{
-    entry.target.dataset.revealInView=entry.isIntersecting?"true":"false";
-    const group=revealGroups.get(entry.target)||[entry.target];
-    group.forEach(element=>element.dataset.revealInView=entry.isIntersecting?"true":"false");
-    revealWhenReady(entry.target);
-  });
-},{threshold:0,rootMargin:"0px"});
-document.querySelectorAll("[data-reveal]").forEach(element=>{
-  const row=element.closest(".detail-image-row");
-  const rowItems=row?[...row.querySelectorAll("[data-reveal]")]:[];
-  const target=rowItems.length>1?row:element;
-  if(!revealGroups.has(target)){
-    revealGroups.set(target,rowItems.length>1?rowItems:[element]);
-    revealObserver.observe(target);
-  }
-  const onReady=()=>revealWhenReady(target);
-  element.addEventListener("load",onReady);
-  element.addEventListener("loadeddata",onReady);
-  element.addEventListener("canplay",onReady);
-  element.addEventListener("error",()=>{
-    element.dataset.revealFailed="true";
-    onReady();
-  },{once:true});
-});
-
-const homeUrl=`index.html?view=${from}#home`;
+const returnParam=params.get('return');
+const returnIndex=returnParam!==null&&Number.isInteger(Number(returnParam))&&Number(returnParam)>=0&&Number(returnParam)<projectData.length
+  ? Number(returnParam) : index;
+const homeUrl=`index.html?view=${from}&project=${returnIndex}#home`;
 document.querySelector('.wordmark').href=homeUrl;
 const close=document.querySelector('.project-close');
 close.href=homeUrl;
 close.addEventListener('click',event=>{
-  if(document.referrer.includes('index.html')){
-    event.preventDefault();
-    history.back();
-  }
+  if(!document.referrer||history.length<2)return;
+  try{
+    const ref=new URL(document.referrer);
+    const folder=new URL('.',location.href);
+    if(ref.origin===folder.origin&&(ref.pathname===folder.pathname||ref.pathname===`${folder.pathname}index.html`)){
+      event.preventDefault();
+      history.back();
+    }
+  }catch(error){ /* Usa il collegamento di ritorno se il referrer non è valido. */ }
 });
 }

@@ -37,8 +37,8 @@ document.querySelectorAll('.project[data-number="002."] .artwork').forEach(cover
 });
 document.querySelectorAll('.project[data-number="003."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/003/cover/cover.png';
-  cover.style.backgroundImage="url('images/003/cover/cover.png')";
+  cover.dataset.previewSrc='images/003/cover/cover.webp';
+  cover.style.backgroundImage="url('images/003/cover/cover.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
@@ -125,6 +125,16 @@ const gridPreview=document.querySelector('.grid-preview');
 const isMobileViewport=window.matchMedia('(max-width: 640px)').matches;
 let current=0;
 const requestedView=isMobileViewport?'full':new URLSearchParams(location.search).get('view');
+const query=new URLSearchParams(location.search);
+const validPosition=value=>value!==null&&value!==undefined&&Number.isInteger(Number(value))&&Number(value)>=0&&Number(value)<projects.length;
+const savedPosition=history.state?.galleryPosition;
+const initialPosition=validPosition(savedPosition)?Number(savedPosition):validPosition(query.get('project'))?Number(query.get('project')):0;
+function rememberPosition(position,view){
+  try{
+    history.replaceState({...history.state,galleryPosition:position,galleryView:view,
+      galleryScroll:document.querySelector('.grid-view').scrollTop},'');
+  }catch(error){ /* La navigazione resta disponibile anche senza history state. */ }
+}
 const cloneSlide=source=>{
   const clone=source.cloneNode(true);
   clone.classList.add('project-clone');
@@ -162,9 +172,10 @@ function showProject(index,direction=0){
   counterNumber.textContent=project.dataset.number;
   counterTitle.textContent=project.dataset.title;
   counter.replaceChildren(counterNumber,counterTitle);
-  counter.href=`project.html?item=${current}&from=full`;
+  counter.href=`project.html?item=${current}&from=full&return=${current}`;
   progress.style.width=`${100/projects.length}%`;
   progress.style.transform=`translateX(${current*100}%)`;
+  if(document.body.dataset.view==='full') rememberPosition(current,'full');
 }
 function setView(view){
   document.body.dataset.view=view;
@@ -214,12 +225,13 @@ gallery.addEventListener('touchend',event=>{
 projects.forEach((project,index)=>{
   const openProject=()=>{
     if(window.matchMedia('(max-width: 640px)').matches)return;
-    location.href=`project.html?item=${index}&from=${document.body.dataset.view||'full'}`;
+    location.href=`project.html?item=${index}&from=${document.body.dataset.view||'full'}&return=${current}`;
   };
   project.addEventListener('click',openProject);
   project.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openProject()}});
   const row=document.createElement('a');
   row.className='project-row';row.href=`project.html?item=${index}&from=grid`;row.setAttribute('role','listitem');
+  row.addEventListener('click',()=>rememberPosition(index,'grid'));
   row.innerHTML=`<span class="row-identity"><span class="row-number">${project.dataset.number}</span><span class="row-title">${project.dataset.title}</span></span><span class="row-type">${project.dataset.type}</span><span class="row-client">${project.dataset.client}</span><span class="row-year">${project.dataset.year}</span>`;
   const showPreview=()=>{
     gridList.classList.add('has-hover');row.classList.add('is-hovered');
@@ -251,5 +263,12 @@ projects.forEach((project,index)=>{
   row.addEventListener('blur',hidePreview);
   gridList.append(row);
 });
-showProject(0);
+// Ripristina la posizione senza animare la gallery dall’inizio.
+track.style.transition='none';
+showProject(initialPosition);
+void track.offsetHeight;
+track.style.transition='';
+if(document.body.dataset.view==='grid'&&history.state?.galleryScroll){
+  document.querySelector('.grid-view').scrollTop=history.state.galleryScroll;
+}
 window.addEventListener('resize',()=>showProject(current));
