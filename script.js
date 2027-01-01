@@ -21,16 +21,16 @@ const track=document.querySelector('.track');
 projects.forEach(project=>track.append(project));
 document.querySelectorAll('.project[data-number="001."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/001/cover/timbro.png';
-  cover.style.backgroundImage="url('images/001/cover/timbro.png')";
+  cover.dataset.previewSrc='images/001/cover/timbro.webp';
+  cover.style.backgroundImage="url('images/001/cover/timbro.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
 });
 document.querySelectorAll('.project[data-number="002."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/002/cover/cover.gif';
-  cover.style.backgroundImage="url('images/002/cover/cover.gif')";
+  cover.dataset.previewSrc='images/002/cover/cover.webp';
+  cover.style.backgroundImage="url('images/002/cover/cover.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
@@ -45,73 +45,73 @@ document.querySelectorAll('.project[data-number="003."] .artwork').forEach(cover
 });
 document.querySelectorAll('.project[data-number="004."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/004/cover/cover.png';
-  cover.style.backgroundImage="url('images/004/cover/cover.png')";
+  cover.dataset.previewSrc='images/004/cover/cover.webp';
+  cover.style.backgroundImage="url('images/004/cover/cover.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
 });
 document.querySelectorAll('.project[data-number="005."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover','project-cover-005');
-  cover.dataset.previewSrc='images/005/cover.gif';
+  cover.dataset.previewSrc='images/005/cover.webp';
   cover.dataset.previewAspect='1.5';
-  cover.style.backgroundImage="url('images/005/cover.gif')";
+  cover.style.backgroundImage="url('images/005/cover.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
 });
 document.querySelectorAll('.project[data-number="012."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/012/GALLERY/cover.png';
-  cover.style.backgroundImage="url('images/012/GALLERY/cover.png')";
+  cover.dataset.previewSrc='images/012/GALLERY/cover.webp';
+  cover.style.backgroundImage="url('images/012/GALLERY/cover.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
 });
 document.querySelectorAll('.project[data-number="008."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/008/cover/Impaginato_Alteri 43.png';
-  cover.style.backgroundImage="url('images/008/cover/Impaginato_Alteri 43.png')";
+  cover.dataset.previewSrc='images/008/cover/Impaginato_Alteri 43.webp';
+  cover.style.backgroundImage="url('images/008/cover/Impaginato_Alteri 43.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
 });
 document.querySelectorAll('.project[data-number="009."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/009/cover/Slide 16_9 - 9.png';
-  cover.style.backgroundImage="url('images/009/cover/Slide 16_9 - 9.png')";
+  cover.dataset.previewSrc='images/009/cover/Slide 16_9 - 9.webp';
+  cover.style.backgroundImage="url('images/009/cover/Slide 16_9 - 9.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
 });
 document.querySelectorAll('.project[data-number="010."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/010/cover/Frame 23.png';
-  cover.style.backgroundImage="url('images/010/cover/Frame 23.png')";
+  cover.dataset.previewSrc='images/010/cover/Frame 23.webp';
+  cover.style.backgroundImage="url('images/010/cover/Frame 23.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
 });
 document.querySelectorAll('.project[data-number="007."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/007/COVER/cover-3.png';
-  cover.style.backgroundImage="url('images/007/COVER/cover-3.png')";
+  cover.dataset.previewSrc='images/007/COVER/cover-3.webp';
+  cover.style.backgroundImage="url('images/007/COVER/cover-3.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
 });
 document.querySelectorAll('.project[data-number="006."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/006/cover/cover.png';
-  cover.style.backgroundImage="url('images/006/cover/cover.png')";
+  cover.dataset.previewSrc='images/006/cover/cover.webp';
+  cover.style.backgroundImage="url('images/006/cover/cover.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';
 });
 document.querySelectorAll('.project[data-number="011."] .artwork').forEach(cover=>{
   cover.classList.add('project-cover');
-  cover.dataset.previewSrc='images/011/COVER/cover.png';
-  cover.style.backgroundImage="url('images/011/COVER/cover.png')";
+  cover.dataset.previewSrc='images/011/COVER/cover.webp';
+  cover.style.backgroundImage="url('images/011/COVER/cover.webp')";
   cover.style.backgroundSize='auto 100svh';
   cover.style.backgroundRepeat='no-repeat';
   cover.style.backgroundPosition='center';

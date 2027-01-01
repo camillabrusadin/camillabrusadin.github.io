@@ -43,24 +43,24 @@ if(project.number==='012.'){
   const gallery=document.querySelector('.detail-gallery');
   gallery.classList.add('detail-gallery--border-memory');
   const media=[
-    ['1.png','image',2008/2835],
-    ['3.png','image',2008/2835],
-    ['4.png','image',470/2835],
-    ['5.png','image',2008/2835],
-    ['6.mov','video',16/9],
-    ['7.png','image',4173/2873],
-    ['Frame 24.png','image',4173/2873],
-    ['Frame 25.png','image',4173/2873],
-    ['Frame 28.png','image',4173/2873],
-    ['Frame 48.png','image',4173/2873],
-    ['Frame 49.png','image',4173/2873],
-    ['Frame 50.png','image',4173/2873],
-    ['Frame 51.png','image',4173/2873],
-    ['Frame 57.png','image',4173/2873],
-    ['Frame 64.png','image',4173/2873],
-    ['Frame 65.png','image',4173/2873],
-    ['Frame 67.png','image',4173/2873],
-    ['frame 100.png','image',1596/1080]
+    ['1.webp','image',2008/2835],
+    ['3.webp','image',2008/2835],
+    ['4.webp','image',470/2835],
+    ['5.webp','image',2008/2835],
+    ['6.mp4','video',16/9],
+    ['7.webp','image',4173/2873],
+    ['Frame 24.webp','image',4173/2873],
+    ['Frame 25.webp','image',4173/2873],
+    ['Frame 28.webp','image',4173/2873],
+    ['Frame 48.webp','image',4173/2873],
+    ['Frame 49.webp','image',4173/2873],
+    ['Frame 50.webp','image',4173/2873],
+    ['Frame 51.webp','image',4173/2873],
+    ['Frame 57.webp','image',4173/2873],
+    ['Frame 64.webp','image',4173/2873],
+    ['Frame 65.webp','image',4173/2873],
+    ['Frame 67.webp','image',4173/2873],
+    ['frame 100.webp','image',1596/1080]
   ];
   const renderMedia=([file,kind,aspect],index)=>{
     const src=`images/012/GALLERY/${encodeURIComponent(file)}`;
@@ -87,31 +87,31 @@ if(project.number==='012.'){
 }
 if(project.number==='011.'){
   document.querySelector('.detail-gallery').innerHTML=[
-    'Sequenza 01.00_00_21_19.Immagine001 copia.jpg',
-    'Sequenza 01.00_03_18_18.Immagine003 copia.jpg',
-    'Sequenza 01.00_03_29_16.Immagine004 copia.jpg',
-    'Sequenza 01.00_04_55_24.Immagine005 copia.jpg',
-    'Sequenza 01.00_05_01_11.Immagine006 copia.jpg',
-    'Sequenza 01.00_05_15_20.Immagine007 copia.jpg',
-    'Sequenza 01.00_06_56_13.Immagine008 copia.jpg',
-    'Sequenza 01.00_07_31_23.Immagine009 copia.jpg',
-    'Sequenza 01.00_07_40_02.Immagine010 copia.jpg',
-    'Sequenza 01.00_08_37_06.Immagine011 copia.jpg',
-    'Sequenza 01.00_08_58_05.Immagine012 copia.jpg',
-    'Sequenza 01.00_09_23_13.Immagine013 copia.jpg',
-    'Sequenza 01.00_09_39_22.Immagine014 copia.jpg',
-    'Sequenza 01.00_10_53_09.Immagine015 copia.jpg',
-    'Sequenza 01.00_25_02_19.Immagine002 copia.jpg'
+    'Sequenza 01.00_00_21_19.Immagine001 copia.webp',
+    'Sequenza 01.00_03_18_18.Immagine003 copia.webp',
+    'Sequenza 01.00_03_29_16.Immagine004 copia.webp',
+    'Sequenza 01.00_04_55_24.Immagine005 copia.webp',
+    'Sequenza 01.00_05_01_11.Immagine006 copia.webp',
+    'Sequenza 01.00_05_15_20.Immagine007 copia.webp',
+    'Sequenza 01.00_06_56_13.Immagine008 copia.webp',
+    'Sequenza 01.00_07_31_23.Immagine009 copia.webp',
+    'Sequenza 01.00_07_40_02.Immagine010 copia.webp',
+    'Sequenza 01.00_08_37_06.Immagine011 copia.webp',
+    'Sequenza 01.00_08_58_05.Immagine012 copia.webp',
+    'Sequenza 01.00_09_23_13.Immagine013 copia.webp',
+    'Sequenza 01.00_09_39_22.Immagine014 copia.webp',
+    'Sequenza 01.00_10_53_09.Immagine015 copia.webp',
+    'Sequenza 01.00_25_02_19.Immagine002 copia.webp'
   ].map((file,index)=>`<img class="detail-image project-photo" src="images/011/Gallery/${encodeURIComponent(file).replaceAll('%2F','/')}" alt="L'altra, fotogramma ${index+1}" loading="lazy">`).join('');
 }
 if(project.number==='010.'){
   document.querySelector('.detail-gallery').innerHTML=[
-    ['images/010/gallery/1.mp4','video'],
-    ['images/010/gallery/2.mp4','video'],
-    ['images/010/gallery/3.mov','video'],
-    ['images/010/gallery/39.png','image'],
+    ['images/010/gallery/1-optimized.mp4','video'],
+    ['images/010/gallery/2-optimized.mp4','video'],
+    ['images/010/gallery/3.mp4','video'],
+    ['images/010/gallery/39.webp','image'],
     ['images/010/gallery/6.mp4','video'],
-    ['images/010/gallery/6_Sentiero.mov','video']
+    ['images/010/gallery/6_Sentiero.mp4','video']
   ].map(([src,kind],index)=>kind==='video'
     ? `<video class="detail-image project-photo" src="${src}" aria-label="Impasse, video ${index+1}" autoplay muted loop playsinline preload="metadata"></video>`
     : `<img class="detail-image project-photo" src="${src}" alt="Impasse, immagine ${index+1}" loading="lazy">`
@@ -119,17 +119,17 @@ if(project.number==='010.'){
 }
 if(project.number==='006.'){
   document.querySelector('.detail-gallery').innerHTML=[
-    'images/006/gallery/1.jpg',
-    'images/006/gallery/2.jpg',
-    'images/006/gallery/3.jpg',
-    'images/006/gallery/4.jpg',
-    'images/006/gallery/5.jpg',
-    'images/006/gallery/6.JPG'
+    'images/006/gallery/1.webp',
+    'images/006/gallery/2.webp',
+    'images/006/gallery/3.webp',
+    'images/006/gallery/4.webp',
+    'images/006/gallery/5.webp',
+    'images/006/gallery/6.webp'
   ].map((src,index)=>`<img class="detail-image project-photo" src="${src}" alt="Questo è ciò che chiamo amicizia, immagine ${index+1}" loading="lazy">`).join('');
 }
 if(project.number==='007.'){
   const gallery=document.querySelector('.detail-gallery');
-  const images=Array.from({length:12},(_,index)=>`images/007/gallery/${String(index+1).padStart(2,'0')}.png`);
+  const images=["images/007/gallery/01.webp", "images/007/gallery/02.webp", "images/007/gallery/03.webp", "images/007/gallery/04.webp", "images/007/gallery/05.webp", "images/007/gallery/06.webp", "images/007/gallery/07.webp", "images/007/gallery/08.webp", "images/007/gallery/09.webp", "images/007/gallery/10.webp", "images/007/gallery/11.webp", "images/007/gallery/12.webp"];
   const renderImage=(src,index)=>`<img class="detail-image project-photo" src="${src}" alt="Capsula, immagine ${index+1}" loading="lazy">`;
   gallery.innerHTML=renderImage(images[0],0)
     + renderImage(images[11],11)
@@ -141,17 +141,17 @@ if(project.number==='007.'){
 if(project.number==='008.'){
   document.querySelector('.detail-gallery').innerHTML=[
     ['images/008/gallery/01.jpg','image'],
-    ['images/008/gallery/02.jpg','image'],
-    ['images/008/gallery/03.mov','video'],
-    ['images/008/gallery/04.png','image'],
-    ['images/008/gallery/05.png','image'],
-    ['images/008/gallery/06.png','image'],
-    ['images/008/gallery/07.png','image'],
-    ['images/008/gallery/08.png','image'],
-    ['images/008/gallery/09.png','image'],
-    ['images/008/gallery/10.mov','video'],
-    ['images/008/gallery/11.jpg','image'],
-    ['images/008/gallery/12.jpg','image']
+    ['images/008/gallery/02.webp','image'],
+    ['images/008/gallery/03.mp4','video'],
+    ['images/008/gallery/04.webp','image'],
+    ['images/008/gallery/05.webp','image'],
+    ['images/008/gallery/06.webp','image'],
+    ['images/008/gallery/07.webp','image'],
+    ['images/008/gallery/08.webp','image'],
+    ['images/008/gallery/09.webp','image'],
+    ['images/008/gallery/10.mp4','video'],
+    ['images/008/gallery/11.webp','image'],
+    ['images/008/gallery/12.webp','image']
   ].map(([src,kind],index)=>kind==='video'
     ? `<video class="detail-image project-photo" src="${src}" aria-label="Alteri, video ${index+1}" autoplay muted loop playsinline preload="metadata"></video>`
     : `<img class="detail-image project-photo" src="${src}" alt="Alteri, immagine ${index+1}" loading="lazy">`
@@ -160,13 +160,13 @@ if(project.number==='008.'){
 if(project.number==='009.'){
   const gallery=document.querySelector('.detail-gallery');
   const images=[
-    'images/009/gallery/gallery02/01.png',
-    'images/009/gallery/gallery02/02.png',
-    'images/009/gallery/gallery02/03.png',
-    'images/009/gallery/gallery02/04.png',
-    'images/009/gallery/gallery02/05.gif',
-    'images/009/gallery/gallery02/06.png',
-    'images/009/gallery/gallery02/07.gif'
+    'images/009/gallery/gallery02/01.webp',
+    'images/009/gallery/gallery02/02.webp',
+    'images/009/gallery/gallery02/03.webp',
+    'images/009/gallery/gallery02/04.webp',
+    'images/009/gallery/gallery02/05.webp',
+    'images/009/gallery/gallery02/06.webp',
+    'images/009/gallery/gallery02/07.webp'
   ];
   const renderImage=(src,index)=>`<img class="detail-image project-photo" src="${src}" alt="No! The sound of dissens ${index+1}" data-gallery-index="${index}" loading="lazy">`;
   gallery.innerHTML=`<div class="detail-image-row detail-image-row--first detail-image-row--same-height">${images.slice(0,2).map((src,index)=>renderImage(src,index+1)).join('')}</div>`
@@ -184,16 +184,16 @@ if(project.number==='009.'){
 }
 if(project.number==='001.'){
   document.querySelector('.detail-gallery').innerHTML=[
-    'images/001/gallery/01.jpg',
-    'images/001/gallery/02.jpg',
-    'images/001/gallery/03.jpg',
-    'images/001/gallery/04.jpg',
-    'images/001/gallery/05.jpg',
+    'images/001/gallery/01.webp',
+    'images/001/gallery/02.webp',
+    'images/001/gallery/03.webp',
+    'images/001/gallery/04.webp',
+    'images/001/gallery/05.webp',
   ].map((src,index)=>`<img class="detail-image project-photo" src="${src}" alt="Palomar guarda il mondo ${index+1}" loading="lazy">`).join('');
 }
 if(project.number==='002.'){
   document.querySelector('.detail-gallery').innerHTML=[
-    'images/002/gallery/01.jpg',
+    'images/002/gallery/01.webp',
     'images/002/gallery/02.jpg',
     'images/002/gallery/03.jpg',
     'images/002/gallery/04.jpg',
@@ -208,19 +208,19 @@ if(project.number==='002.'){
 }
 if(project.number==='003.'){
   document.querySelector('.detail-gallery').innerHTML=[
-    ['images/003/gallery/01.jpg','image'],
+    ['images/003/gallery/01.webp','image'],
     ['images/003/gallery/02.jpg','image'],
-    ['images/003/gallery/03.mov','video'],
+    ['images/003/gallery/03.mp4','video'],
     ['images/003/gallery/05.webp','image'],
     ['images/003/gallery/06.jpg','image'],
-    ['images/003/gallery/08.jpeg',,'image'],
-    ['images/003/gallery/09.mov','video'],
-    ['images/003/gallery/176.jpg',,'image'],
-    ['images/003/gallery/177.jpg','image'],
-    ['images/003/gallery/178.jpg','image'],
-    ['images/003/gallery/179.jpg','image'],
-    ['images/003/gallery/180.jpg','image'],
-    ['images/003/gallery/181.jpg','image'],
+    ['images/003/gallery/08.jpeg','image'],
+    ['images/003/gallery/09.mp4','video'],
+    ['images/003/gallery/176.webp','image'],
+    ['images/003/gallery/177.webp','image'],
+    ['images/003/gallery/178.webp','image'],
+    ['images/003/gallery/179.webp','image'],
+    ['images/003/gallery/180.webp','image'],
+    ['images/003/gallery/181.webp','image'],
     ['images/003/gallery/07.jpg','image'],
   ].map(([src,kind],index)=>kind==='video'
     ? `<video class="detail-image project-photo" src="${src}" aria-label="Illumia, video ${index+1}" autoplay muted loop playsinline preload="metadata"></video>`
@@ -232,11 +232,11 @@ if(project.number==='004.'){
   const images=[
     ['images/004/gallery/01.mp4','video'],
     ['images/004/gallery/02.jpg','image'],
-    ['images/004/gallery/03.jpg','image'],
-    ['images/004/gallery/04.jpg','image'],
+    ['images/004/gallery/03.webp','image'],
+    ['images/004/gallery/04.webp','image'],
     ['images/004/gallery/05.jpg','image'],
-    ['images/004/gallery/06.jpg','image'],
-    ['images/004/gallery/07.jpg','image'],
+    ['images/004/gallery/06.webp','image'],
+    ['images/004/gallery/07.webp','image'],
   ];
   const renderImage=([src,kind],index)=>kind==='video'
     ? `<video class="detail-image project-photo" src="${src}" aria-label="Anthropogenic Narratives, video ${index+1}" autoplay muted loop playsinline preload="metadata"></video>`
@@ -249,15 +249,15 @@ if(project.number==='004.'){
 if(project.number==='005.'){
   const gallery=document.querySelector('.detail-gallery');
   const images=[
-    ['images/005/gallery/01.mov','video'],
-    ['images/005/gallery/02.mov','video'],
-    ['images/005/gallery/03.mov','video'],
-    ['images/005/gallery/04.mov','video'],
-    ['images/005/gallery/05.mov','video'],
-    ['images/005/gallery/06.jpg','image'],
-    ['images/005/gallery/07.png','image'],
-    ['images/005/gallery/08.mov','video'],
-    ['images/005/gallery/09.mov','video'],
+    ['images/005/gallery/01.mp4','video'],
+    ['images/005/gallery/02.mp4','video'],
+    ['images/005/gallery/03.mp4','video'],
+    ['images/005/gallery/04.mp4','video'],
+    ['images/005/gallery/05.mp4','video'],
+    ['images/005/gallery/06.webp','image'],
+    ['images/005/gallery/07.webp','image'],
+    ['images/005/gallery/08.mp4','video'],
+    ['images/005/gallery/09.mp4','video'],
   ];
   const renderImage=([src,kind],index)=>kind==='video'
     ? `<video class="detail-image project-photo" src="${src}" aria-label="Internet Art Archive, video ${index+1}" autoplay muted loop playsinline preload="metadata"></video>`
